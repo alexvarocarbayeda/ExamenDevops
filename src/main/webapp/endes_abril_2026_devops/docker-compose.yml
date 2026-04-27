@@ -1,0 +1,16 @@
+version: "3"
+services:
+  servidorweb:
+    image: tomcat:9.0
+    ports:
+      - "8080:8080"
+    volumes:
+      - ./web:/usr/local/tomcat/webapps
+
+  espejoweb:
+    image: tomcat:9.0
+    ports:
+      - "8888:8080"
+    volumes:
+      - ./espejo:/usr/local/tomcat/webapps
+
